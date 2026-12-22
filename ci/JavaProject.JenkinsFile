@@ -19,9 +19,7 @@ pipeline {
                     echo "Build step started"
                     export PATH="$PATH:/opt/gradle/gradle-7.6/bin"
 
-                    gradle build
-
-                    echo "build step completed successfuly" 
+                    gradle build...........................................................................................................
                     echo "Build step completed successfully. Next step is Test ...."
                 '''
             }
